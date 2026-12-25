@@ -93,7 +93,6 @@ LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 pod install
 
 - 原 WLoc（UI / 应用基础 / WLoc 响应逻辑）：[OpenHRTT/wloc](https://github.com/OpenHRTT/wloc)（MIT）
 - CVE-2026-114015 公开 PoC 与思路：[acheong08/CVE-2026-114015](https://github.com/acheong08/CVE-2026-114015)
-- 响应改写算法参考：[Reukix/Reloc2](https://github.com/Reukix/Reloc2)（AGPL-3.0；`RelocResponsePatcher.swift` 是其 `patchRelocResponse` 的 Swift 移植）
 - 漏洞背景：Apple 安全公告（如 [iOS/iPadOS 27.3.1](https://support.apple.com/en-us/150281)、[iPadOS 17.7.12](https://support.apple.com/en-us/150284)）与 [Supernetworks: Never a Boring SSL](https://www.supernetworks.org/pages/blog/never-a-boring-ssl)
 
 ## 许可
